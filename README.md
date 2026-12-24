@@ -32,10 +32,10 @@ npm run dev
 
 ## Screenshots
 
-![Product listing](screenshots/listing.png)
-![Product detail](screenshots/detail.png)
-![Cart](screenshots/cart.png)
+![Product listing](screenshots/listing.png.jpeg)
+![Product detail](screenshots/detail.png.jpeg)
+![Cart](screenshots/cart.png.jpeg)
 
 ## Live Demo
 
-https://YOUR-LINK.vercel.app
+[theChickenShop](https://thechickenshop.vercel.app/)
