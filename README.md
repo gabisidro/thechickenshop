@@ -1,32 +1,41 @@
-# React + TypeScript + Vite
+# theChickenShop
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React + TypeScript e-commerce frontend built for Mini Project 2 (AIM-FSDAI).
 
-Currently, two official plugins are available:
+## Product
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+theChickenShop sells chicken from six shops in one cart: roasted, fried, grilled and wings. It is a different category from my capstone.
 
-## React Compiler
+This is a student project. It is not connected to the shops named in it, and the menu and prices are samples.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- React + TypeScript
+- Zustand (cart state)
+- shadcn/ui
+- React Router, Tailwind CSS and Vite
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Pages
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- **Product Listing**: every dish, with a filter for each shop
+- **Product Detail**: picture, price, details, stock and a quantity picker
+- **Cart**: change quantities, remove dishes, and see the subtotal, delivery and total
+
+## Setup
+
+Run these two commands in your project root:
+
+```
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Screenshots
+
+![Product listing](screenshots/listing.png)
+![Product detail](screenshots/detail.png)
+![Cart](screenshots/cart.png)
+
+## Live Demo
+
+https://YOUR-LINK.vercel.app
